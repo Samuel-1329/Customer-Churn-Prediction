@@ -120,7 +120,7 @@ telecom_churn_project/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/telecom-churn-analysis.git
+git clone https://github.com/Samuel-1329/telecom-churn-analysis.git
 cd telecom-churn-analysis
 
 # 2. Install dependencies
