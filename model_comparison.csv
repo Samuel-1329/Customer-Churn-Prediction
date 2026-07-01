@@ -1,0 +1,5 @@
+Model,Accuracy,F1_Score,ROC_AUC,CV_AUC,CV_Std
+Logistic Regression,0.6508,0.4949,0.7421,0.7494,0.0126
+Decision Tree,0.5983,0.4779,0.7124,0.7068,0.0112
+Random Forest,0.7644,0.1981,0.7071,0.7241,0.0138
+Gradient Boosting,0.7622,0.2369,0.737,0.7432,0.0103
